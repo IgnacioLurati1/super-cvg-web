@@ -1,0 +1,1 @@
+import{Bh as e,pn as t}from"./app-CnqoHnxD.js";var n=n=>n?e.filter(e=>e.materias.some(e=>t(n,e))):[];export{n as t};
